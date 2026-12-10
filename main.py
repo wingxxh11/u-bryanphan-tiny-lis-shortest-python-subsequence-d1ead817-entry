@@ -7,5 +7,5 @@ for _ in[0]*next(a):
  t=[]
  for _ in[0]*next(a):
   j=bisect_left(t,x:=next(a));t[j:j+1]=x,
- o+=str(len(t))+'\n'
+ o+=f'{len(t)}\n'
 open('/output/'+f[:-2]+'out','w').write(o)
