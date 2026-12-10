@@ -4,5 +4,5 @@ o=open('/output/'+o[:-2]+'out','w')
 next(a)
 for n in a:
  t=[]
- while n:x=next(a);n-=1;i=bisect.bisect(t,x-1);t[i:i+1]=x,
+ while n:n-=1;x=next(a);i=bisect.bisect(t,x-1);t[i:i+1]=x,
  print(len(t),file=o)
